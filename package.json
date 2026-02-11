@@ -1,0 +1,16 @@
+{
+  "name": "node-bun-gc-memory-test",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "node:test": "node --expose-gc index.ts",
+    "bun:test": "bun run index.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
